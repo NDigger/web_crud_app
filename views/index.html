@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="styles.css">
+  <title>CRUD</title>
+</head>
+<body>
+  <main>
+    <h1 id="title">CRUD app</h1>
+    <a id="insert-row" href="/message_forms/add_message/index.html">ADD ROW</a>
+    
+    <div id="adjustments">
+      <div class="adjustment-container">
+        <p>Sorting:</p>
+        <button id="sort-id">No sort by sort-id</button>
+        <button id="sort-text">No sort by sort-text</button>
+        <button id="sort-char">No sort by sort-char</button>
+      </div>
+      <div class="adjustment-container">
+        <p>Filtering:</p>
+        <input class="filter-input" id="filter-id" type="number" placeholder="ID">
+        <input class="filter-input" id="filter-text" type="text" placeholder="Text">
+        <select id="filter-char">
+          <option value="" selected>-</option>
+          <option value="a">a</option>
+          <option value="b">b</option>
+          <option value="c">c</option>
+        </select>
+      </div>
+    </div>
+    <div id="messages"></div>
+    <section id="page-info">
+      <button id="previous-page-button">Previous Page</button>
+      <p><span id="current-page"></span>/<span id="total-page-count"></span></p>
+      <button id="next-page-button">Next Page</button>
+    </section>
+  </main>
+  <script type="module" src="/sorting.js"></script>
+  <script type="module" src="/filtering.js"></script>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

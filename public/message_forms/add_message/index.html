@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1 id="title">Seems you want to add a message</h1>
+        <h2>Keep in mind you can't use more than 300 characters :D</h2>
+        <form id="form" action="/api/message" method="POST">
+            <textarea id="textarea" name="text" type="text" maxlength="300" placeholder="How is your mood?"></textarea>
+            <select name="char" id="char">
+                <option value="a">a</option>
+                <option value="b">b</option>
+                <option value="c">c</option>
+            </select>
+            <button id="add-message" type="submit">Add a message to the database</button>
+        </form>
+    </main>
+    <script src="script.js"></script>
+    <script src="/message_forms/main.js"></script>
+</body>
+</html>

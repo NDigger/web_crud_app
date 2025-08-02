@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Bahnschrift SemiBold', 'Arial';
+}
+
+body {
+    background-image: 
+        linear-gradient(to right, #ccc 1px, transparent 1px),
+        linear-gradient(to bottom, #ccc 1px, transparent 1px);
+    background-size: 20px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    max-width: 100vw;
+}
+
+#title {
+    text-align: center;
+    margin-top: 30px;
+}
+
+h2 {
+    margin-bottom: 30px;;
+}
+
+#insert-row {
+    background-color: rgb(207, 255, 207);
+    padding: 10px 40px;
+    border-radius: 10px;
+    margin: 20px;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 900px;
+}
+
+textarea {
+    width: 100%;
+    resize: none;
+    height: 100px;
+    padding: 5px;
+    font-size: 1.2rem;
+}
+
+#messages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.message-container {
+    border: 2px solid gray;
+    margin: 5px;
+    border-radius: 8px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 5px;
+}
+
+.message-info {
+    display: flex;
+    align-items: center;
+}
+
+.message-id {
+    border-right: 2px dotted black;
+    text-align: center;
+    padding: 10px 10px;
+    margin-right: 0px;
+}
+
+.message-text {
+    word-break: break-all;
+    max-width: 600px;
+}
+
+.message-char {
+    background-color: aliceblue;
+    margin-left: 10px;
+    margin-right: 20px;
+    padding: 10px 17px;
+    border-radius: 50%;
+}
+
+.message-buttons:hover * {
+    cursor: pointer;
+}
+
+.update-message {
+    background-color: rgb(172, 255, 172);
+    border: none;
+    padding: 5px 25px;
+    border-radius: 10px;
+}
+
+.remove-message {
+    background-color: rgb(240, 149, 131);
+    border:none;
+    padding: 5px 10px;
+    border-radius: 10px;
+}   
+
+button:hover {
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#adjustments {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.adjustment-container {
+    display: flex;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+#page-info {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin: 20px 0px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.no-hover:hover {
+    cursor: default;
+}
+
+.filter-input {
+    width: 100px;
+}
